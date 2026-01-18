@@ -219,4 +219,4 @@ def generate_sales_report(transactions, enriched_transactions, output_file='outp
 
         print(f"Success! Report generated at {output_file}")
     except Exception as e:
-        print(f"Error generating report: {e}")
+        print(f"Error generating report: {e}")# Reviewed
